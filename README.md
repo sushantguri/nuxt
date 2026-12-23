@@ -24,9 +24,9 @@ It provides a number of features that make it easy to build fast, SEO-friendly, 
 - Go full-stack with our server/ directory
 - Extensible with [300+ modules](https://nuxt.com/modules)
 - Deployment to a variety of [hosting platforms](https://nuxt.com/deploy)
-- ...[and much more](https://nuxt.com) 🚀
+- ...[and much more](https://nuxt.com) 
 
-## 🚀 Getting Started
+##  Getting Started
 
 Use the following command to create a new starter project. This will create a starter project with all the necessary files and dependencies:
 
